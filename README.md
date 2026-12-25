@@ -1,26 +1,10 @@
 # Meeting room booking
 
-A small personal project to practise spec-driven development with AI.
+A personal project, just started, to practise spec-driven development with AI.
 
-## How I work
+Status: planning only. No code yet.
 
-1. I plan the feature in `story.md`: goal, rules, phases and tests.
-2. The AI builds one phase at a time, with tests.
-3. I review the code and run the tests before moving to the next phase.
-4. When a decision changes, I record it in `decision-log.md` so the AI does not undo it later.
+- `story.md`: goal, business rules, phases and tests
+- `decision-log.md`: empty for now; I will record changes here as I build
 
-I used AI to help draft these documents and to write the code. I reviewed and edited both.
-
-AI tools used: [name the tools you really used]
-
-## Run it
-
-    npm install
-    npm test
-    npm start
-
-## Status
-
-- [ ] Phase 1: booking rules
-- [ ] Phase 2: API
-- [ ] Phase 3: cancel and list
+AI helped draft these documents. Next step: Phase 1, tests first.
